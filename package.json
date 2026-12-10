@@ -21,7 +21,7 @@
     "express-fileupload": "^1.2.0",
     "express-flash": "0.0.2",
     "express-session": "^1.17.1",
-    "form-data": "^3.0.0",
+    "form-data": "^4.0.7",
     "fs": "0.0.1-security",
     "govuk-frontend": "^3.15.0",
     "http": "0.0.1-security",
@@ -38,7 +38,6 @@
     "properties-reader": "^2.2.0",
     "request": "^2.88.2",
     "router": "^2.3.0",
-    "unirest": "^0.6.0",
     "xlsx": "^0.16.9",
     "xmlhttprequest": "^1.8.0"
   },
