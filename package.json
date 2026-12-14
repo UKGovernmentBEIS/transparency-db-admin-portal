@@ -32,7 +32,7 @@
     "multer": "^2.5.0",
     "node-fetch": "^2.6.1",
     "nodemon": "^3.1.14",
-    "passport": "^0.4.0",
+    "passport": "^0.6.0",
     "passport-local": "^1.0.0",
     "path": "^0.12.7",
     "properties-reader": "^2.2.0",
